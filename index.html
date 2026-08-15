@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rishithasri | Portfolio</title>
+
+<meta name="description"
+content="Rishithasri - Second-year SCSDS student at Sai University.">
+
+<style>
+
+/* ================================
+   GLOBAL
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg: #090510;
+
+    --glass: rgba(255,255,255,0.06);
+    --glass-border: rgba(255,255,255,0.16);
+
+    --text: #faf5ff;
+    --muted: #c4b5c9;
+
+    --purple: #c084fc;
+    --purple-light: #e9d5ff;
+
+    --rose: #fb7185;
+    --rose-light: #fda4af;
+
+    --gold: #f5c97a;
+
+    --shadow: rgba(0,0,0,0.50);
+}
+
+
+/* ================================
+   BODY
+================================ */
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    color: var(--text);
+
+    background: var(--bg);
+
+    overflow-x: hidden;
+}
+
+
+/* ================================
+   BACKGROUND GLOW
+================================ */
+
+body::before {
+    content: "";
+
+    position: fixed;
+
+    width: 550px;
+    height: 550px;
+
+    top: -200px;
+    left: -180px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(192,132,252,0.25),
+            transparent 70%
+        );
+
+    filter: blur(35px);
+
+    z-index: -2;
+}
+
+
+body::after {
+    content: "";
+
+    position: fixed;
+
+    width: 550px;
+    height: 550px;
+
+    right: -200px;
+    bottom: -200px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(251,113,133,0.20),
+            transparent 70%
+        );
+
+    filter: blur(35px);
+
+    z-index: -2;
+}
+
+
+.background {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: -3;
+
+    background:
+        linear-gradient(
+            120deg,
+            #08040d,
+            #12091a,
+            #160d18,
+            #08040d
+        );
+}
+
+
+/* ================================
+   NAVIGATION
+================================ */
+
+nav {
+
+    position: fixed;
+
+    top: 20px;
+
+    left: 5%;
+
+    width: 90%;
+
+    padding: 16px 25px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,0.09),
+            rgba(255,255,255,0.025)
+        );
+
+    border:
+        1px solid var(--glass-border);
+
+    border-radius: 22px;
+
+    backdrop-filter: blur(25px);
+
+    -webkit-backdrop-filter: blur(25px);
+
+    box-shadow:
+
+        0 10px 40px var(--shadow),
+
+        inset 0 1px 1px
+        rgba(255,255,255,0.18);
+
+    z-index: 1000;
+}
+
+
+.logo {
+
+    font-size: 23px;
+
+    font-weight: 700;
+
+    color: white;
+}
+
+
+.logo span {
+
+    color: var(--purple-light);
+}
+
+
+nav ul {
+
+    display: flex;
+
+    gap: 22px;
+
+    list-style: none;
+}
+
+
+nav a {
+
+    color: #e9d5ff;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+
+nav a:hover {
+
+    color: var(--rose-light);
+}
+
+
+/* ================================
+   HOME
+================================ */
+
+#home {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 150px 20px 80px;
+}
+
+
+.hero {
+
+    max-width: 920px;
+
+    padding: 65px 45px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,0.11),
+            rgba(255,255,255,0.025)
+        );
+
+    border:
+        1px solid rgba(255,255,255,0.19);
+
+    border-radius: 32px;
+
+    backdrop-filter: blur(30px);
+
+    -webkit-backdrop-filter: blur(30px);
+
+    box-shadow:
+
+        0 30px 70px rgba(0,0,0,0.55),
+
+        inset 0 1px 1px
+        rgba(255,255,255,0.20);
+}
+
+
+/* MIRROR REFLECTION */
+
+.hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: -160%;
+
+    left: -100%;
+
+    width: 300%;
+
+    height: 300%;
+
+    background:
+
+        linear-gradient(
+            120deg,
+            transparent 42%,
+            rgba(255,255,255,0.11) 50%,
+            transparent 58%
+        );
+
+    transform: rotate(15deg);
+
+    pointer-events: none;
+}
+
+
+.hero small {
+
+    color: var(--purple-light);
+
+    letter-spacing: 5px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+.hero h1 {
+
+    font-size: 65px;
+
+    margin: 20px 0 12px;
+}
+
+
+.hero h1 span {
+
+    background:
+
+        linear-gradient(
+            90deg,
+            var(--purple-light),
+            var(--rose-light),
+            var(--gold)
+        );
+
+    -webkit-background-clip: text;
+
+    color: transparent;
+}
+
+
+.hero h2 {
+
+    color: #f3e8ff;
+
+    font-size: 25px;
+
+    font-weight: 500;
+}
+
+
+.hero p {
+
+    max-width: 720px;
+
+    margin: 25px auto;
+
+    color: var(--muted);
+
+    font-size: 17px;
+}
+
+
+/* ================================
+   BUTTONS
+================================ */
+
+.buttons {
+
+    margin-top: 30px;
+}
+
+
+.btn {
+
+    display: inline-block;
+
+    padding: 13px 27px;
+
+    margin: 6px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+
+.primary {
+
+    color: #17051c;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            var(--purple-light),
+            var(--rose-light)
+        );
+
+    box-shadow:
+
+        0 10px 35px
+        rgba(192,132,252,0.20);
+}
+
+
+.secondary {
+
+    color: white;
+
+    background:
+        rgba(255,255,255,0.06);
+
+    border:
+        1px solid rgba(255,255,255,0.20);
+}
+
+
+.btn:hover {
+
+    transform:
+        translateY(-4px)
+        scale(1.03);
+
+    box-shadow:
+        0 12px 35px rgba(0,0,0,0.35);
+}
+
+
+/* ================================
+   SECTIONS
+================================ */
+
+section {
+
+    padding: 110px 8%;
+}
+
+
+.section-title {
+
+    text-align: center;
+
+    margin-bottom: 50px;
+}
+
+
+.section-title h2 {
+
+    font-size: 42px;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            var(--purple-light),
+            var(--rose-light),
+            var(--gold)
+        );
+
+    -webkit-background-clip: text;
+
+    color: transparent;
+}
+
+
+.section-title p {
+
+    color: var(--muted);
+
+    margin-top: 8px;
+}
+
+
+/* ================================
+   GLASS CARD
+================================ */
+
+.glass-card {
+
+    background:
+
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,0.08),
+            rgba(255,255,255,0.025)
+        );
+
+    border:
+        1px solid var(--glass-border);
+
+    border-radius: 24px;
+
+    backdrop-filter: blur(25px);
+
+    -webkit-backdrop-filter: blur(25px);
+
+    box-shadow:
+
+        0 20px 55px rgba(0,0,0,0.35),
+
+        inset 0 1px 1px
+        rgba(255,255,255,0.13);
+}
+
+
+/* ================================
+   ABOUT
+================================ */
+
+.about-card {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    padding: 42px;
+}
+
+
+.about-card p {
+
+    color: #e5d9e8;
+
+    margin-bottom: 18px;
+
+    font-size: 17px;
+}
+
+
+.about-card strong {
+
+    color: var(--purple-light);
+}
+
+
+/* ================================
+   EDUCATION
+================================ */
+
+.education-card {
+
+    max-width: 850px;
+
+    margin: auto;
+
+    padding: 38px;
+
+    border-left:
+        4px solid var(--purple);
+}
+
+
+.education-card h3 {
+
+    font-size: 26px;
+
+    color: var(--purple-light);
+}
+
+
+.education-card h4 {
+
+    font-size: 21px;
+
+    margin: 9px 0;
+
+    color: white;
+}
+
+
+.education-card p {
+
+    color: var(--muted);
+
+    margin: 9px 0;
+}
+
+
+/* ================================
+   SKILLS
+================================ */
+
+.skills {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(180px, 1fr));
+
+    gap: 20px;
+}
+
+
+.skill {
+
+    padding: 30px;
+
+    text-align: center;
+
+    transition: 0.35s;
+}
+
+
+.skill:hover {
+
+    transform:
+        translateY(-10px);
+
+    border-color:
+        rgba(192,132,252,0.45);
+
+    box-shadow:
+
+        0 20px 50px
+        rgba(192,132,252,0.12);
+}
+
+
+.skill-icon {
+
+    font-size: 40px;
+}
+
+
+.skill h3 {
+
+    color: var(--purple-light);
+
+    margin: 12px 0 5px;
+}
+
+
+.skill p {
+
+    color: var(--muted);
+
+    font-size: 14px;
+}
+
+
+/* ================================
+   GITHUB
+================================ */
+
+.github-card {
+
+    max-width: 850px;
+
+    margin: auto;
+
+    padding: 55px;
+
+    text-align: center;
+}
+
+
+.github-icon {
+
+    font-size: 60px;
+
+    margin-bottom: 10px;
+}
+
+
+.github-card h3 {
+
+    font-size: 30px;
+
+    color: var(--rose-light);
+
+    margin: 12px 0;
+}
+
+
+.github-card p {
+
+    color: var(--muted);
+
+    margin-bottom: 25px;
+}
+
+
+/* ================================
+   CONTACT
+================================ */
+
+.contact-card {
+
+    max-width: 700px;
+
+    margin: auto;
+
+    padding: 42px;
+
+    text-align: center;
+}
+
+
+.contact-card p {
+
+    color: #e5d9e8;
+
+    margin: 17px;
+}
+
+
+.contact-card a {
+
+    color: var(--purple-light);
+
+    text-decoration: none;
+}
+
+
+.contact-card a:hover {
+
+    color: var(--gold);
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+footer {
+
+    padding: 32px;
+
+    text-align: center;
+
+    background:
+        rgba(255,255,255,0.03);
+
+    border-top:
+        1px solid rgba(255,255,255,0.10);
+
+    color: #8b7d91;
+}
+
+
+footer strong {
+
+    color: var(--purple-light);
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 800px) {
+
+    nav {
+
+        top: 10px;
+
+        width: 94%;
+
+        left: 3%;
+
+        flex-direction: column;
+
+        gap: 12px;
+    }
+
+
+    nav ul {
+
+        gap: 10px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+
+    nav ul li a {
+
+        font-size: 12px;
+    }
+
+
+    .hero {
+
+        padding: 48px 20px;
+    }
+
+
+    .hero h1 {
+
+        font-size: 42px;
+    }
+
+
+    .hero h2 {
+
+        font-size: 19px;
+    }
+
+
+    section {
+
+        padding: 80px 5%;
+    }
+
+
+    .section-title h2 {
+
+        font-size: 34px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="background"></div>
+
+
+<!-- ================================
+     NAVIGATION
+================================ -->
+
+<nav>
+
+    <div class="logo">
+
+        Rishithasri
+
+    </div>
+
+
+    <ul>
+
+        <li>
+            <a href="#home">Home</a>
+        </li>
+
+        <li>
+            <a href="#about">About</a>
+        </li>
+
+        <li>
+            <a href="#education">Education</a>
+        </li>
+
+        <li>
+            <a href="#skills">Skills</a>
+        </li>
+
+        <li>
+            <a href="#github">GitHub</a>
+        </li>
+
+        <li>
+            <a href="#contact">Contact</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+<!-- ================================
+     HOME
+================================ -->
+
+<section id="home">
+
+    <div class="hero">
+
+        <small>
+            COMPUTING • DATA SCIENCE • TECHNOLOGY
+        </small>
+
+
+        <h1>
+
+            Hi, I'm
+            <span>Rishithasri</span>
+
+        </h1>
+
+
+        <h2>
+
+            Computing & Data Science Student
+
+        </h2>
+
+
+        <p>
+
+            Second-year Computing and Data Science student
+            at Sai University, interested in programming,
+            data analytics, problem solving and technology.
+
+        </p>
+
+
+        <div class="buttons">
+
+            <a
+                href="#about"
+                class="btn primary">
+
+                About Me
+
+            </a>
+
+
+            <a
+                href="https://github.com/rishithasrisalapakshi-hue"
+                target="_blank"
+                class="btn secondary">
+
+                GitHub Profile
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================================
+     ABOUT
+================================ -->
+
+<section id="about">
+
+    <div class="section-title">
+
+        <h2>
+            About Me
+        </h2>
+
+        <p>
+            A little about my journey
+        </p>
+
+    </div>
+
+
+    <div class="glass-card about-card">
+
+        <p>
+
+            Hello! I'm
+            <strong>Rishithasri</strong>,
+            a second-year
+            <strong>Computing and Data Science</strong>
+            student at
+            <strong>Sai University</strong>.
+
+        </p>
+
+
+        <p>
+
+            I am interested in technology,
+            programming, data and problem solving.
+
+        </p>
+
+
+        <p>
+
+            I am currently developing my knowledge
+            in programming, data structures,
+            algorithms, data analytics and
+            modern computing technologies.
+
+        </p>
+
+
+        <p>
+
+            I am focused on building a strong
+            technical foundation and continuously
+            improving my problem-solving skills.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================================
+     EDUCATION
+================================ -->
+
+<section id="education">
+
+    <div class="section-title">
+
+        <h2>
+            Education
+        </h2>
+
+        <p>
+            Academic background
+        </p>
+
+    </div>
+
+
+    <div class="glass-card education-card">
+
+        <h3>
+
+            🎓 Computing and Data Science
+
+        </h3>
+
+
+        <h4>
+
+            Sai University
+
+        </h4>
+
+
+        <p>
+
+            <strong>Current Level:</strong>
+            2nd Year
+
+        </p>
+
+
+        <p>
+
+            Studying computing, programming,
+            data science, algorithms and
+            data-driven technologies.
+
+        </p>
+
+
+        <p>
+
+            <strong>Areas of Focus:</strong>
+
+            Programming • Data Structures •
+            Algorithms • Python • C •
+            Data Analytics
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================================
+     SKILLS
+================================ -->
+
+<section id="skills">
+
+    <div class="section-title">
+
+        <h2>
+            Technical Skills
+        </h2>
+
+        <p>
+            Technologies and concepts I am developing
+        </p>
+
+    </div>
+
+
+    <div class="skills">
+
+
+        <div class="glass-card skill">
+
+            <div class="skill-icon">
+                🐍
+            </div>
+
+            <h3>
+                Python
+            </h3>
+
+            <p>
+                Programming & Problem Solving
+            </p>
+
+        </div>
+
+
+        <div class="glass-card skill">
+
+            <div class="skill-icon">
+                💻
+            </div>
+
+            <h3>
+                C Programming
+            </h3>
+
+            <p>
+                Programming Fundamentals
+            </p>
+
+        </div>
+
+
+        <div class="glass-card skill">
+
+            <div class="skill-icon">
+                🧠
+            </div>
+
+            <h3>
+                Data Structures
+            </h3>
+
+            <p>
+                Fundamental Data Structures
+            </p>
+
+        </div>
+
+
+        <div class="glass-card skill">
+
+            <div class="skill-icon">
+                ⚡
+            </div>
+
+            <h3>
+                Algorithms
+            </h3>
+
+            <p>
+                Problem Solving & Complexity
+            </p>
+
+        </div>
+
+
+        <div class="glass-card skill">
+
+            <div class="skill-icon">
+                📊
+            </div>
+
+            <h3>
+                Data Analytics
+            </h3>
+
+            <p>
+                Data Analysis & Visualization
+            </p>
+
+        </div>
+
+
+        <div class="glass-card skill">
+
+            <div class="skill-icon">
+                🌐
+            </div>
+
+            <h3>
+                Web Development
+            </h3>
+
+            <p>
+                HTML, CSS & JavaScript
+            </p>
+
+        </div>
+
+
+        <div class="glass-card skill">
+
+            <div class="skill-icon">
+                🔧
+            </div>
+
+            <h3>
+                GitHub
+            </h3>
+
+            <p>
+                Version Control & Hosting
+            </p>
+
+        </div>
+
+
+        <div class="glass-card skill">
+
+            <div class="skill-icon">
+                ⚙️
+            </div>
+
+            <h3>
+                Problem Solving
+            </h3>
+
+            <p>
+                Logical & Analytical Thinking
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- ================================
+     GITHUB
+================================ -->
+
+<section id="github">
+
+    <div class="section-title">
+
+        <h2>
+            GitHub
+        </h2>
+
+        <p>
+            My coding profile
+        </p>
+
+    </div>
+
+
+    <div class="glass-card github-card">
+
+        <div class="github-icon">
+            💻
+        </div>
+
+
+        <h3>
+            rishithasrisalapakshi-hue
+        </h3>
+
+
+        <p>
+
+            Visit my GitHub profile to explore
+            my repositories, coding work and
+            future projects.
+
+        </p>
+
+
+        <a
+            href="https://github.com/rishithasrisalapakshi-hue"
+            target="_blank"
+            class="btn primary">
+
+            Visit My GitHub
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================================
+     CONTACT
+================================ -->
+
+<section id="contact">
+
+    <div class="section-title">
+
+        <h2>
+            Let's Connect
+        </h2>
+
+        <p>
+            Feel free to reach out
+        </p>
+
+    </div>
+
+
+    <div class="glass-card contact-card">
+
+
+        <p>
+
+            📧
+
+            <strong>Email:</strong>
+
+            <a
+                href="mailto:Rishithasrisalapakshi@gmail.com">
+
+                Rishithasrisalapakshi@gmail.com
+
+            </a>
+
+        </p>
+
+
+        <p>
+
+            💻
+
+            <strong>GitHub:</strong>
+
+            <a
+                href="https://github.com/rishithasrisalapakshi-hue"
+                target="_blank">
+
+                rishithasrisalapakshi-hue
+
+            </a>
+
+        </p>
+
+
+        <p>
+
+            🎓
+
+            <strong>University:</strong>
+
+            Sai University
+
+        </p>
+
+
+        <p>
+
+            📚
+
+            <strong>Degree:</strong>
+
+            Computing and Data Science
+
+        </p>
+
+
+        <p>
+
+            📖
+
+            <strong>Year:</strong>
+
+            2nd Year
+
+        </p>
+
+
+    </div>
+
+</section>
+
+
+<!-- ================================
+     FOOTER
+================================ -->
+
+<footer>
+
+    <p>
+
+        © 2026
+        <strong>Rishithasri</strong>
+
+    </p>
+
+
+    <p>
+
+        Computing & Data Science •
+        Sai University
+
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>
